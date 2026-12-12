@@ -268,6 +268,14 @@ SSL, keine externen Tracker ohne Zustimmung.
 ### Deployment-Workflow
 Schrittweises Deployment mit Backup, `wp search-replace`, Cache-Clearing und Tests.
 
+## 🔄 Skills und ECC aktuell halten
+
+`/skill-update` aus [MGD Todo](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) prüft globale Skill-Ordner und ausdrücklich ausgewählte Projekte. Er erkennt identische oder abweichende Kopien und schützt lokale Anpassungen sowie festgelegte Projektversionen. Unveränderte registrierte Kopien lassen sich mit Sicherung aktualisieren. Git-Checkouts und native Plugins wie ECC bleiben bei ihrem eigenen Updateverfahren.
+
+ECC Core ergänzt Planung, Tests, Fehlersuche und Security-Review. Vor Einrichtung und Updates Agent, Scope und vorhandenen Manager prüfen; keine native Plugin-Installation mit einer vollständigen manuellen Kopie überlagern. Laufende Sitzungen können alte Anweisungen behalten. Ein normaler Webchat ohne lokalen Zugriff kann Deinen Rechner nicht durchsuchen.
+
+[Anleitung, Konfiguration, Dublettenprüfung und ECC-Updates](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md)
+
 <!-- MGD-RELATED:START -->
 ## Skill-Empfehlungen
 
@@ -310,7 +318,7 @@ Passt gut dazu:
 
 </details>
 
-Mit `/skill-update` (im Todo-Skill) holst du alle lokal installierten MGD-Skills auf den neuesten Stand.
+Mit `/skill-update` (im Todo-Skill) prüfst du globale und projektbezogene Installationen und aktualisierst unveränderte registrierte Kopien mit Sicherung. Git-Checkouts und Plugins behalten ihren eigenen Updateweg.
 <!-- MGD-RELATED:END -->
 
 ## Lizenz
@@ -330,6 +338,18 @@ Diese Daten dürfen **niemals** die lokale Maschine verlassen — weder nach Git
 ## Impressum
 
 Angaben gemäß § 5 DDG — Siehe [`IMPRESSUM.md`](IMPRESSUM.md).
+
+<!-- MGD-USAGE-SUPPORT:START -->
+> [!CAUTION]
+> **Nutzung auf eigene Gefahr**
+>
+> Die Nutzung dieses Projekts erfolgt auf eigene Verantwortung. Prüfe Funktionen, Anleitungen und Ergebnisse für deinen konkreten Einsatzzweck und sichere betroffene Daten vor Änderungen. Tests und Beispiele können nicht alle Systemumgebungen und Anwendungsfälle abdecken.
+
+> [!TIP]
+> **Support durch Michael Gahn DESIGN**
+>
+> Unterstützung bei Einrichtung, individuellen Anpassungen und Fehleranalyse erhältst du bei [Michael Gahn DESIGN](https://michael-gahn.de/kontakt/) oder per E-Mail an [Anfrage@Michael-Gahn.de](mailto:Anfrage@Michael-Gahn.de). Der Support kann kostenpflichtig sein; Umfang und Kosten werden vorab abgestimmt.
+<!-- MGD-USAGE-SUPPORT:END -->
 
 <!-- MGD-LEGAL -->
 ---
@@ -353,7 +373,6 @@ Tel.: +49 (0) 151 59156639
 E-Mail: Anfrage@Michael-Gahn.de
 
 Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:  
-Steuernummer: 223/222/02451  
 Ust-ID: DE288143343
 
 Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle weder verpflichtet noch bereit.

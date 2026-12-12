@@ -7,6 +7,11 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 - Neues Doc `docs/WP-SHIELD-SECURITY.md`: Shield Security (Funktionsweise, Free gegen Pro, empfohlene Konfiguration, Notausgang, Fehlersuche, Quellen). Aus Hersteller-Doku gelesen, nicht an einer Installation getestet; Nicht-Belegtes ist markiert.
 - `SKILL.md`: Link und Kurzregeln für Shield-Änderungen auf Live-Seiten.
 
+## Unreleased
+
+- ECC Core für Planung, Tests, Fehlersuche und Security-Review ausdrücklich in den Skill-Ablauf eingebunden. Agent, Scope und vorhandenen Installationsweg berücksichtigen; keine doppelte native/manuelle Vollinstallation.
+- Gemeinsamen Skill-Updater für globale und projektbezogene Installationen dokumentiert. Lokale Anpassungen, Projekt-Pins und bestehende Manager erhalten; Dubletten nach Herkunft und Scope prüfen. Keine Produktversion oder Registry-Pins geändert.
+
 ## [1.11.0] — 2026-11-24
 
 - Neues Doc `docs/DIVI5-KOMMANDOZENTRALE-UND-DESIGNSYSTEM.md`: sicherer Kommandozentrale-Ablauf, Variablen, Presets, Bibliothek, Theme Builder, Designsystem-Reihenfolge und Prüfliste.

@@ -79,7 +79,13 @@ Die Installation des Begleit-Skills ist in der README beschrieben. Codex:
 
 ## Ergänzende Skills: Erstinstallation und Updates
 
-Bei der ersten Installation dieses Skills Hallmark (`npx skills add nutlope/hallmark -g`), ECC Core (offizieller Codex-Marktplatz beziehungsweise `npx ecc-universal@2.2.3 install --guided --harness codex --profile core --yes`) und Superpowers aus dem offiziellen Codex-Plugin-Marktplatz zusätzlich einrichten. Der lokale Skill-Update-Ablauf aktualisiert dieselben Quellen. Nur offizielle GitHub-/Marketplace-Quellen verwenden, vorhandene Nutzeranpassungen nicht überschreiben und erforderliches Plugin-Vertrauen beim Agenten belassen.
+Bei einer beauftragten Einrichtung oder Aktualisierung Hallmark, ECC Core und Superpowers zuerst nach Agent, Scope, Version und Installationsweg erfassen. Nur offizielle Quellen verwenden, Nutzeranpassungen und Projekt-Pins erhalten und denselben Manager weiterverwenden. ECC Core bei autorisierter Erstinstallation passend zum tatsächlich verwendeten Agenten einrichten; native Plugins nicht mit vollständigen manuellen Kopien überlagern. Neue Hooks, MCP-Verbindungen oder Vertrauensfreigaben sind kein automatischer Bestandteil eines Updates.
+
+### ECC Core für WordPress und Divi
+
+[ECC](https://github.com/affaan-m/ECC) gezielt für Planung, Tests, systematische Fehlersuche und Security-Review nutzen. Bei Plugins insbesondere Capabilities, Nonces, Eingabeprüfung, Escaping und REST-Berechtigungen prüfen; bei Divi zusätzlich native Einstellungen, Presets und responsive Frontend-Ausgabe. WordPress-Core-APIs, Elegant-Themes-Dokumentation und bestehende Projektregeln haben Vorrang. ECC ergänzt `/divi-validate` und `/divi-responsive`; eine statische Prüfung ersetzt keinen sichtbaren Frontend-Test.
+
+Für globale und projektbezogene Installationen `/skill-update` aus MGD Todo verwenden. Der Agent prüft Herkunft, vollständigen Inhalt, Pins, lokale Anpassungen und mögliche Überschneidungen. ECC und andere native Plugins ausschließlich über ihren tatsächlichen Manager aktualisieren. [Updateanleitung und Grenzen](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL/blob/main/docs/skill-update.md). Nach einem Update Zielstand kontrollieren und bei Bedarf eine neue Sitzung beziehungsweise den dokumentierten Reload verwenden.
 
 ## Qualitätssicherung: Validierung und Responsive Design
 

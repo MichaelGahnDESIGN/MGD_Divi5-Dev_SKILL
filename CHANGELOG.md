@@ -2,6 +2,11 @@
 
 Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
+## [1.12.0] — 2026-12-12
+
+- Neues Doc `docs/WP-SHIELD-SECURITY.md`: Shield Security (Funktionsweise, Free gegen Pro, empfohlene Konfiguration, Notausgang, Fehlersuche, Quellen). Aus Hersteller-Doku gelesen, nicht an einer Installation getestet; Nicht-Belegtes ist markiert.
+- `SKILL.md`: Link und Kurzregeln für Shield-Änderungen auf Live-Seiten.
+
 ## [1.11.0] — 2026-11-24
 
 - Neues Doc `docs/DIVI5-KOMMANDOZENTRALE-UND-DESIGNSYSTEM.md`: sicherer Kommandozentrale-Ablauf, Variablen, Presets, Bibliothek, Theme Builder, Designsystem-Reihenfolge und Prüfliste.

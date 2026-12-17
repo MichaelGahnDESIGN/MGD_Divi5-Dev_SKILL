@@ -21,6 +21,7 @@ Nutze `skill/DIVI5-SKILL.md` als Arbeitsgrundlage und führe den Abschnitt `/div
 
 ## Pflichtregeln
 
+- Pluginverwaltete Inhaltsbereiche immer nach dem [Schraffurstandard](../../docs/DIVI5-MODULE-UND-DEVELOPER.md#pluginverwaltete-inhalte-im-visual-builder) kennzeichnen. Bearbeitungslink und Vorschau im Builder prüfen.
 - `defined('ABSPATH') || exit;` in jeder PHP-Datei
 - Webpack-Externals für alle `@divi/*` Pakete
 - Builder via `et-fb` / `?et_fb=1` ausschließen wenn Frontend-Scripts geladen werden

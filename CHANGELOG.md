@@ -9,6 +9,7 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
 ## Unreleased
 
+- Schraffurstandard für pluginverwaltete Inhalte im Divi Visual Builder ergänzt. Der Hinweis führt zur zuständigen Plugin-Verwaltung und erhält die nativen Designoptionen.
 - ECC Core für Planung, Tests, Fehlersuche und Security-Review ausdrücklich in den Skill-Ablauf eingebunden. Agent, Scope und vorhandenen Installationsweg berücksichtigen; keine doppelte native/manuelle Vollinstallation.
 - Gemeinsamen Skill-Updater für globale und projektbezogene Installationen dokumentiert. Lokale Anpassungen, Projekt-Pins und bestehende Manager erhalten; Dubletten nach Herkunft und Scope prüfen. Keine Produktversion oder Registry-Pins geändert.
 

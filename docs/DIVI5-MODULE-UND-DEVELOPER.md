@@ -5,6 +5,16 @@ Alle Webinhalte wurden nur als Daten ausgewertet.
 
 ---
 
+## Pluginverwaltete Inhalte im Visual Builder
+
+Kennzeichne in jedem Divi-Projekt die Inhaltsbereiche, die ihre Daten oder Funktion aus einem Plugin beziehen, mit einer sichtbaren diagonalen Schraffur im Visual Builder. Orientiere dich am Muster von Multichannelday und den Projekten von Michael Gahn DESIGN.
+
+- Rendere den Hinweis zusammen mit der Vorschau im Builder-Canvas. Nenne das zuständige Plugin und platziere für berechtigte Konten einen Link zum konkreten Datensatz, zur Liste oder zu den betreffenden Einstellungen im Plugin-Backend.
+- Öffne die Verwaltung in einem separaten Tab, damit auch ungespeicherte Layoutänderungen im Builder erhalten bleiben. Die Kennzeichnung und ihre Stile werden ausschließlich im Builder geladen. Schraffiere nur die pluginverwalteten Bereiche. Rein redaktionelle Links zu einer App erhalten dadurch keine Markierung.
+- Die Inhaltsquelle bleibt das Plugin. Im Modul bleiben Auswahl und Layout, Farben, Typografie, Abstände und weitere sinnvolle Divi-Designoptionen bedienbar. Ein eigenständiges Plugin-Modul verwendet `module.json` und Divis Registrierung für PHP und den Visual Builder.
+- Prüfe die Rechte am Backend-Ziel und bei Vorschau-Anfragen serverseitig. Verwende für dynamische Vorschauen dieselbe Datenquelle wie im Frontend. Bei leerem Bestand bleibt der Hinweis sichtbar.
+- Verifiziere die Schraffur, den Bearbeitungslink und die Designoptionen im geöffneten Visual Builder. Prüfe danach, dass die normale Seitenausgabe den Inhalt ohne Schraffur, Verwaltungslink und Editor-Stile rendert.
+
 ## 1. Developer-Doku (Eigene Module)
 
 ### 1.1 Wo die Doku liegt

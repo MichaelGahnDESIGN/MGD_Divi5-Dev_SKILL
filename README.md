@@ -187,6 +187,8 @@ GitHub-Release ab. Ein Website-Deployment bleibt ein eigener Auftrag.
 
 ## Divi-5-Funktionsreferenz
 
+Die veröffentlichte Version **v1.13.0** bündelt die Änderungen seit v1.6.0. OpenDesign ist optional für Designbriefs und klickbare Entwürfe. Der [lokale Funktionsnachweis](docs/DIVI5-LOKALER-FUNKTIONSTEST-2026-12.md) ergänzt die Herstellerdokumentation um Browserprüfungen für Divi 5.20.1. [Release und geprüftes ZIP](https://github.com/MichaelGahnDESIGN/MGD_Divi5-Dev_SKILL/releases/tag/v1.13.0)
+
 Der [Funktionsatlas und die Release-Chronik](docs/DIVI5-FUNKTIONSATLAS-2026-12.md) verlinken offizielle Anleitungen für den Visual Builder, native Module, Theme Builder, Designsystem und Automatisierung. Stand 17.12.2026.
 
 ## Repository-Struktur

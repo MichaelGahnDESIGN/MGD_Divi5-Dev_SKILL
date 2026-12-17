@@ -38,7 +38,9 @@ Diese Regeln gelten für ALLE Outputs dieses Skills — Code, Dateien, Kommentar
 
 ### Technischer Stack
 
-**Aktualitätsregel (17.10.2026):** Installierte Version, offizieller Release-Stand und tatsächlich geprüfte Funktionen getrennt erfassen. Die folgenden Versionsbeispiele sind keine automatische Updateempfehlung. Aktuelle Recherche und native Umsetzung: [Divi 5 – Stand Oktober 2026](docs/DIVI5-2026-10.md).
+**Aktualitätsregel:** Installierte Divi-Version, offiziellen Release-Stand und tatsächlich geprüfte Funktionen getrennt erfassen. Der [Funktionsatlas und die Release-Chronik](docs/DIVI5-FUNKTIONSATLAS-2026-12.md) dokumentiert den Quellenstand vom 17.12.2026 (Divi 5.20.1). Für ältere Projekte siehe [Divi 5 – Stand Oktober 2026](docs/DIVI5-2026-10.md).
+
+Bei Funktionsanfragen zuerst die native Lösung im Atlas und in der Herstellerdoku prüfen. Ab 5.15 Components und Slots für gemeinsam gepflegte Strukturen, ab 5.16 Mehrfachauswahl für Seitenänderungen und ab 5.20 Variablenmodi für Farb- und Abstandsvarianten prüfen. Für dynamische Besucher-Umschaltung die Modus-Aktionen ab 5.20.1 am Zielcontainer einsetzen und das Frontend separat prüfen.
 
 - **WordPress 7.0** "Armstrong" (Mai 2026) — PHP 8.3+ empfohlen
 - **Divi 5** (React-basierter Builder, Elegant Themes)

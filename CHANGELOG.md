@@ -9,6 +9,8 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
 ## Unreleased
 
+- Divi-5-Funktionsatlas mit Herstellerquellen, Release-Chronik Juni bis Dezember 2026 und Praxisrezepten ergänzt. Skill und README verweisen auf den Quellenstand 5.20.1.
+
 - Schraffurstandard für pluginverwaltete Inhalte im Divi Visual Builder ergänzt. Der Hinweis führt zur zuständigen Plugin-Verwaltung und erhält die nativen Designoptionen.
 - ECC Core für Planung, Tests, Fehlersuche und Security-Review ausdrücklich in den Skill-Ablauf eingebunden. Agent, Scope und vorhandenen Installationsweg berücksichtigen; keine doppelte native/manuelle Vollinstallation.
 - Gemeinsamen Skill-Updater für globale und projektbezogene Installationen dokumentiert. Lokale Anpassungen, Projekt-Pins und bestehende Manager erhalten; Dubletten nach Herkunft und Scope prüfen. Keine Produktversion oder Registry-Pins geändert.

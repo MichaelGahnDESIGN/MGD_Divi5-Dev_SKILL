@@ -185,6 +185,10 @@ aus mehreren MGD-Repositories nur einmal installieren.
 Veröffentlichung mit Version, Changelog, geprüftem Paket, Tag und tatsächlichem
 GitHub-Release ab. Ein Website-Deployment bleibt ein eigener Auftrag.
 
+## Divi-5-Funktionsreferenz
+
+Der [Funktionsatlas und die Release-Chronik](docs/DIVI5-FUNKTIONSATLAS-2026-12.md) verlinken offizielle Anleitungen für den Visual Builder, native Module, Theme Builder, Designsystem und Automatisierung. Stand 17.12.2026.
+
 ## Repository-Struktur
 
 ```text

@@ -1,5 +1,7 @@
 # Thema B: Divi 5 Funktionen und Release-Stand (Recherche 28.10.2026)
 
+> Historischer Recherchestand. Die aktuelle Übersicht steht im [Funktionsatlas und in der Release-Chronik](DIVI5-FUNKTIONSATLAS-2026-12.md).
+
 Marker: ✅ belegt | ⚠️ wichtiger Hinweis | ☑️ offen/unklar | 🔎 gefunden
 
 ## 0. Wichtigste Punkte vorab

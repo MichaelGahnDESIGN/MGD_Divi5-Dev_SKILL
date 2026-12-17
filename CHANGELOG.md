@@ -2,12 +2,7 @@
 
 Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
-## [1.12.0] — 2026-12-12
-
-- Neues Doc `docs/WP-SHIELD-SECURITY.md`: Shield Security (Funktionsweise, Free gegen Pro, empfohlene Konfiguration, Notausgang, Fehlersuche, Quellen). Aus Hersteller-Doku gelesen, nicht an einer Installation getestet; Nicht-Belegtes ist markiert.
-- `SKILL.md`: Link und Kurzregeln für Shield-Änderungen auf Live-Seiten.
-
-## Unreleased
+## [1.13.0] — 2026-12-18
 
 - OpenDesign als optionale Empfehlung für Designbrief und klickbare Prototypen vor der nativen Divi-Umsetzung ergänzt.
 - Neun lokale Funktionsprüfungen für Divi 5.20.1 dokumentiert, darunter Variablenmodi, Interaktionen, Components, Bulk Editing, Grid, SVG-Icons, Notes, Post Filter und Frontend-Vorschau.
@@ -17,6 +12,11 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 - Schraffurstandard für pluginverwaltete Inhalte im Divi Visual Builder ergänzt. Der Hinweis führt zur zuständigen Plugin-Verwaltung und erhält die nativen Designoptionen.
 - ECC Core für Planung, Tests, Fehlersuche und Security-Review ausdrücklich in den Skill-Ablauf eingebunden. Agent, Scope und vorhandenen Installationsweg berücksichtigen; keine doppelte native/manuelle Vollinstallation.
 - Gemeinsamen Skill-Updater für globale und projektbezogene Installationen dokumentiert. Lokale Anpassungen, Projekt-Pins und bestehende Manager erhalten; Dubletten nach Herkunft und Scope prüfen. Keine Produktversion oder Registry-Pins geändert.
+
+## [1.12.0] — 2026-12-12
+
+- Neues Doc `docs/WP-SHIELD-SECURITY.md`: Shield Security (Funktionsweise, Free gegen Pro, empfohlene Konfiguration, Notausgang, Fehlersuche, Quellen). Aus Hersteller-Doku gelesen, nicht an einer Installation getestet; Nicht-Belegtes ist markiert.
+- `SKILL.md`: Link und Kurzregeln für Shield-Änderungen auf Live-Seiten.
 
 ## [1.11.0] — 2026-11-24
 

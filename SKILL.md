@@ -1349,6 +1349,10 @@ add_action('wp_enqueue_scripts', function () {
 - [MGD-Bugreport-Skill](https://github.com/MichaelGahnDESIGN/MGD_BugReport_SKILL) — Professionelle Bug-Reports
 - [MGD-ToDo-SKILL](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) — Aufgabenverwaltung
 
+**Optional für die Entwurfsphase**
+
+- [OpenDesign](https://github.com/nexu-io/open-design) unterstützt den Designbrief mit [Design Brief](https://github.com/nexu-io/open-design/blob/main/skills/design-brief/SKILL.md) und klickbare HTML-Entwürfe mit [Web Prototype](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype/SKILL.md). Nutze den freigegebenen Entwurf als Vorlage. Übernimm Farben, Typografie und Abstände in Divi-Variablen und Presets und baue die Seite mit nativen Divi-Modulen, Components und bei Bedarf Theme-Builder-Vorlagen. So bleibt sie im Visual Builder bearbeitbar.
+
 **Empfohlenes Modell:** Claude Sonnet 4.6 oder höher für komplexe Plugin-Entwicklung und Architektur-Fragen.
 
 ---

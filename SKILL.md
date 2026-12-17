@@ -38,7 +38,7 @@ Diese Regeln gelten für ALLE Outputs dieses Skills — Code, Dateien, Kommentar
 
 ### Technischer Stack
 
-**Aktualitätsregel:** Installierte Divi-Version, offiziellen Release-Stand und tatsächlich geprüfte Funktionen getrennt erfassen. Der [Funktionsatlas und die Release-Chronik](docs/DIVI5-FUNKTIONSATLAS-2026-12.md) dokumentiert den Quellenstand vom 17.12.2026 (Divi 5.20.1). Für ältere Projekte siehe [Divi 5 – Stand Oktober 2026](docs/DIVI5-2026-10.md).
+**Aktualitätsregel:** Installierte Divi-Version, offiziellen Release-Stand und tatsächlich geprüfte Funktionen getrennt erfassen. Der [Funktionsatlas und die Release-Chronik](docs/DIVI5-FUNKTIONSATLAS-2026-12.md) dokumentiert den Quellenstand vom 17.12.2026 (Divi 5.20.1). Die [lokalen Testbefunde für 5.20.1](docs/DIVI5-LOKALER-FUNKTIONSTEST-2026-12.md) zeigen auch die Grenzen der gemeinsamen Bearbeitung synchronisierter Komponenten und die Bedeutung der mobilen Trefferfläche. Für ältere Projekte siehe [Divi 5 – Stand Oktober 2026](docs/DIVI5-2026-10.md).
 
 Bei Funktionsanfragen zuerst die native Lösung im Atlas und in der Herstellerdoku prüfen. Ab 5.15 Components und Slots für gemeinsam gepflegte Strukturen, ab 5.16 Mehrfachauswahl für Seitenänderungen und ab 5.20 Variablenmodi für Farb- und Abstandsvarianten prüfen. Für dynamische Besucher-Umschaltung die Modus-Aktionen ab 5.20.1 am Zielcontainer einsetzen und das Frontend separat prüfen.
 

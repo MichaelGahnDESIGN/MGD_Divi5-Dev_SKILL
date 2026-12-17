@@ -9,6 +9,8 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
 ## Unreleased
 
+- Neun lokale Funktionsprüfungen für Divi 5.20.1 dokumentiert, darunter Variablenmodi, Interaktionen, Components, Bulk Editing, Grid, SVG-Icons, Notes, Post Filter und Frontend-Vorschau.
+
 - Divi-5-Funktionsatlas mit Herstellerquellen, Release-Chronik Juni bis Dezember 2026 und Praxisrezepten ergänzt. Skill und README verweisen auf den Quellenstand 5.20.1.
 
 - Schraffurstandard für pluginverwaltete Inhalte im Divi Visual Builder ergänzt. Der Hinweis führt zur zuständigen Plugin-Verwaltung und erhält die nativen Designoptionen.

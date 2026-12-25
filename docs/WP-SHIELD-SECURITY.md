@@ -4,6 +4,10 @@
 > Marker: ❓ Frage, ⚠️ wichtiger Hinweis, ✅ erledigt, ☑️ offen, 🔎 geprüft.
 
 
+## Divi MCP mit Shield einrichten
+
+[REST-API-Ausschlüsse für Divi MCP](DIVI5-MCP-SHIELD.md) – Menüpfad, Einträge, Verbindungstest und Rücknahme der Freigabe.
+
 ---
 
 ## 01 – Was Shield kann und wie es funktioniert

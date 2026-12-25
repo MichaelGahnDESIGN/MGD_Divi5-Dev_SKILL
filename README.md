@@ -38,7 +38,17 @@ Abgleich beschreibt [der Wissensstand](docs/WISSENSSTAND.md).
 - Menschen, die Divi-Child-Themes, eigene WordPress-Plugins und Animationen professionell umsetzen möchten
 - Projekte, bei denen DSGVO-Konformität, lokale Assets und kommerzielle Nutzbarkeit Pflicht sind
 
-## Was Dieser Skill Macht
+## Divi MCP in eigenen Worten nutzen
+
+| Deine Bitte | So reagiert der Skill |
+| --- | --- |
+| „Verbinde dich mit Divi MCP“ | Er prüft die Verbindung zur gewünschten Website und führt bei Bedarf durch die Einrichtung. |
+| „Nutze Divi MCP“ | Er prüft den Zugriff lesend. Du kannst direkt eine Aufgabe ergänzen, etwa „Liste die Module der Startseite auf“. |
+| „Welche Presets verwendet meine Divi-Startseite?“ | Der Skill schlägt Divi MCP selbst vor, wenn er dafür Daten aus WordPress braucht. |
+
+Bei mehreren Websites fragt der Skill nach dem Ziel. Für einen reinen Verbindungstest genügt Lesezugriff. Die [Anleitung für Codex und Shield Security](docs/DIVI5-MCP-SHIELD.md) erklärt die beiden REST-Ausnahmen und den Umgang mit einem Einmallink.
+
+## Was dieser Skill macht
 
 | Befehl | Was passiert |
 |--------|-------------|
@@ -47,6 +57,7 @@ Abgleich beschreibt [der Wissensstand](docs/WISSENSSTAND.md).
 | `/divi-install-docker` | Docker-Entwicklungsumgebung für WordPress + Divi aufsetzen |
 | `/divi-childtheme` | Divi Child-Theme mit korrekter Struktur, lokalen Fonts und Enqueue erstellen |
 | `/divi-backup` | Lokales Backup von Datenbank und Dateien erstellen |
+| `/divi-mcp` | Divi MCP prüfen, mit `verbinden` einrichten oder eine konkrete Aufgabe übergeben |
 | `/divi-dev` | Entwicklungs-Checkliste, Datei-Watcher, Workflow-Übersicht starten |
 | `/divi-project-filesystem` | Projektordner mit MGD-AI-Basic-Projektordner anlegen |
 | `/divi-plugin` | Neues WordPress-Plugin für Divi erstellen (sicher, strukturiert) |
@@ -187,7 +198,7 @@ GitHub-Release ab. Ein Website-Deployment bleibt ein eigener Auftrag.
 
 ## Divi-5-Funktionsreferenz
 
-Die veröffentlichte Version **v1.13.0** bündelt die Änderungen seit v1.6.0. OpenDesign ist optional für Designbriefs und klickbare Entwürfe. Der [lokale Funktionsnachweis](docs/DIVI5-LOKALER-FUNKTIONSTEST-2026-12.md) ergänzt die Herstellerdokumentation um Browserprüfungen für Divi 5.20.1. [Release und geprüftes ZIP](https://github.com/MichaelGahnDESIGN/MGD_Divi5-Dev_SKILL/releases/tag/v1.13.0)
+Mit **v1.14.0** kannst du Divi MCP in Alltagssprache aufrufen. OpenDesign ist optional für Designbriefs und klickbare Entwürfe. Der [lokale Funktionsnachweis](docs/DIVI5-LOKALER-FUNKTIONSTEST-2026-12.md) ergänzt die Herstellerdokumentation um Browserprüfungen für Divi 5.20.1. [Release und geprüftes ZIP](https://github.com/MichaelGahnDESIGN/MGD_Divi5-Dev_SKILL/releases/tag/v1.14.0)
 
 Der [Funktionsatlas und die Release-Chronik](docs/DIVI5-FUNKTIONSATLAS-2026-12.md) verlinken offizielle Anleitungen für den Visual Builder, native Module, Theme Builder, Designsystem und Automatisierung. Stand 17.12.2026.
 

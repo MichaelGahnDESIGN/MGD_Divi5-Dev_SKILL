@@ -2,6 +2,12 @@
 
 Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
+## [1.14.0] — 2026-12-25
+
+- „Verbinde dich mit Divi MCP“ startet die Verbindungsprüfung und bei Bedarf die Einrichtung. „Nutze Divi MCP“ verwendet den passenden Zugang. Beide Clients erhalten die Befehlsvorlage `/divi-mcp`.
+- Bei Aufgaben an bestehenden Divi-Seiten schlägt der Skill einen passenden Lesezugriff selbst vor. Vor dem Zugriff prüft er die Zuordnung zur Website und zur Umgebung.
+- Divi MCP mit Codex bei jeder Einrichtung auf Shield-Sperren prüfen. [Anleitung mit beiden Namensräumen und Rücknahme](docs/DIVI5-MCP-SHIELD.md) ergänzt.
+
 ## [1.13.0] — 2026-12-18
 
 - OpenDesign als optionale Empfehlung für Designbrief und klickbare Prototypen vor der nativen Divi-Umsetzung ergänzt.

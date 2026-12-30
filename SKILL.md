@@ -132,6 +132,8 @@ Erkenne freie Formulierungen auch ohne Slash-Befehl. Nutze das konkrete Anliegen
 
 **Verbindung belegen.** Prüfe die für diese Sitzung verfügbaren Werkzeuge und führe einen passenden lesenden Aufruf aus, etwa die Website-Informationen. Gleiche die gemeldete Website mit dem Auftrag ab. Bei Abweichung stoppen. Fehlt der konfigurierte Server in der Sitzung, zuerst den Client neu laden und erneut prüfen. Eine gespeicherte Konfiguration allein belegt keine aktive Verbindung.
 
+**Werkzeuge abgleichen.** Wenn Codex weniger Werkzeuge als Divi meldet, vergleiche die Namen und `_meta.ui.visibility` nach der [Anleitung zur Sichtbarkeit](docs/DIVI5-MCP-SHIELD.md#werkzeuge-in-codex-abgleichen). Nur für die App bestimmte Werkzeuge bleiben der Divi-Oberfläche vorbehalten. Öffne das passende Bedienfeld einmal pro Vorgang und warte auf die Person. Eine Antwort auf eine Rückfrage ersetzt keine Freigabe.
+
 **Umfang einhalten.** Verwende nur tatsächlich angebotene und erlaubte Werkzeuge. Vor Schreibzugriffen Ziel, Sicherung und Freigabe prüfen. Eine Verbindung allein erlaubt weder Änderungen noch Veröffentlichung. Bei fehlender Funktion die Grenze benennen und einen passenden Weg über den Visual Builder anbieten.
 
 ### /divi-builder

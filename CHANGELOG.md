@@ -2,6 +2,10 @@
 
 Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 
+## [Unveröffentlicht]
+
+- `/divi-mcp` gleicht die Werkzeugnamen und ihre Sichtbarkeit ab. Die Anleitung erklärt, welche Schritte bei Freigaben und Rückfragen der Divi-Oberfläche vorbehalten sind.
+
 ## [1.14.0] — 2026-12-25
 
 - „Verbinde dich mit Divi MCP“ startet die Verbindungsprüfung und bei Bedarf die Einrichtung. „Nutze Divi MCP“ verwendet den passenden Zugang. Beide Clients erhalten die Befehlsvorlage `/divi-mcp`.

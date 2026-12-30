@@ -44,6 +44,24 @@ Beide Pfade mit HTTPS und `OPTIONS` ohne Zugangsdaten prüfen. Bei HTTP 401 mit 
 4. Den vollständigen Autorisierungswert einschließlich `Basic` geschützt im Arbeitsspeicher übernehmen. Am MCP-Endpunkt mit `Authorization` und `Accept: application/json, text/event-stream` zuerst `initialize` mit `2025-11-25` senden. Anschließend `notifications/initialized` und `tools/list` ausführen. Beide Folgeaufrufe brauchen die zurückgegebene `Mcp-Session-Id` und die ausgehandelte `MCP-Protocol-Version`.
 5. Erst nach gültiger Werkzeugliste den Eintrag unter `mcp_servers` mit `url` und `http_headers.Authorization` im beauftragten lokalen Client speichern. Die Datei nur für den Besitzer les- und schreibbar halten (`0600`). Konfiguration nachlesen, übrige Einstellungen vergleichen und die tatsächlich gelieferten Werkzeuge zählen. Falls nötig Codex neu laden oder neu starten und den Server im Client prüfen.
 
+## Werkzeuge in Codex abgleichen
+
+1. Lies für dieselbe Website und denselben Zugang alle Seiten von `tools/list` über `nextCursor`. Vergleiche die eindeutigen Namen mit den Werkzeugen der aktiven Sitzung. Berücksichtige Serverpräfixe und die Umwandlung von Bindestrichen in Unterstriche. Prüfe, ob dabei Namen zusammenfallen.
+2. Prüfe je Werkzeug `_meta.ui.visibility`. Ohne Angabe sind Modell und App vorgesehen. Enthält die Liste `model`, darf Codex das Werkzeug dem Modell anbieten. Bei `["app"]` darf nur die Bedienoberfläche es aufrufen. Melde Serverzahl, Zahl der Modellwerkzeuge und ungeklärte Abweichungen getrennt.
+3. Fehlen weitere Modellwerkzeuge, prüfe die Website-Zuordnung, die Werkzeugrechte in Divi, die Codex-Filter `enabled_tools` und `disabled_tools` sowie den Sitzungsstand. Bei einer vollständig durch die Sichtbarkeit erklärten Differenz entfällt die Neueinrichtung.
+
+**Beispiel aus einer Leseprüfung.** Von 185 Werkzeugen waren 182 in Codex direkt verfügbar. Divi reservierte genau drei für die Oberfläche. Die Zahlen hängen von Version und Konfiguration ab.
+
+| Nur für die Divi-Oberfläche | Aufgabe |
+| --- | --- |
+| `divi-decide-approval` | Die ausdrückliche Entscheidung der Person zur gespeicherten Aktion übermitteln |
+| `divi-get-question` | Den Stand einer Rückfrage im Bedienfeld lesen |
+| `divi-answer-question` | Die Antwort der Person übermitteln |
+
+**Freigabe oder Rückfrage ausstehend.** Verwende nur die vom Server zurückgegebene Vorgangskennung bzw. den Fragezustand. Öffne mit `divi-open-approval` oder `divi-open-question` das passende Feld einmal und warte. Mit `divi-get-approval` kannst du den Status einer vorhandenen Aktion prüfen. Eine Freigabe kann die gespeicherte Aktion bereits ausführen. Prüfe das Ergebnis vor jedem weiteren Schreibzugriff.
+
+Falls das Feld fehlt, prüfe über `resources/list` und `resources/read` die angegebene `_meta.ui.resourceUri`. Eine lesbare HTML-Ressource belegt nur den Abruf. Bei fehlender Anzeige, Abbruch oder unklarem Status stoppe den abhängigen Schritt und benenne die offene Nutzeraktion. Keine direkten Aufrufe der App-Werkzeuge, keine automatischen Antworten und keine Änderung der Sichtbarkeit oder Freigabepflicht.
+
 ## Nach dem Test
 
 Bei einer befristeten Freigabe auch im Fehlerfall nur die für diesen Test hinzugefügten Zeilen entfernen. Vorher auf parallele Änderungen achten. Den gespeicherten Zustand prüfen und den angemeldeten Verbindungstest ohne erneute Einlösung wiederholen, sofern Zugangsdaten vorliegen. Falls der Betrieb eine dauerhafte Ausnahme braucht, Umfang und Freigabe mit der verantwortlichen Person klären.
@@ -53,4 +71,7 @@ Im Abschlussbericht den fehlgeschlagenen Schritt, HTTP-Status und nächsten Schr
 ## Quellen
 
 - [Divi MCP einrichten und Werkzeugrechte verwalten](https://help.elegantthemes.com/en/articles/18629880-how-to-connect-your-ai-tool-to-divi-5-with-divi-mcp)
+- [MCP Apps – Sichtbarkeit von Werkzeugen](https://github.com/modelcontextprotocol/ext-apps/blob/main/specification/draft/apps.mdx)
+- [Codex und MCP](https://developers.openai.com/codex/mcp/)
+
 - [Shield Security zu REST-Ausnahmen](https://help.getshieldsecurity.com/article/413-support-redirect)
